@@ -60,7 +60,7 @@
     "name": "Investigator Suite",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A case documentation application for private investigators and law enforcement investigators. Case folders hold people, notes, photographs, timeline, and scanned identification. On-device ID scanning, VIN Search, dictation, Face ID lock, encrypted backup, English and Spanish. No account and no cloud. Nothing about a person is looked up; the one outside request is VIN Search, which sends only the VIN to NHTSA's public vehicle decoder.",
+    "description": "A case documentation application for private investigators and law enforcement investigators. Case folders hold people, notes, photographs, timeline, interviews, surveillance logs, and scanned identification. Case dashboard, search across every case, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, an automatic activity log, PDF and Word export, app lock, encrypted backup, English and Spanish. Optional Billing for private investigators. No account and no cloud. Nothing about a person is looked up; the one outside request is VIN Search, which sends only the VIN to NHTSA's public vehicle decoder.",
     "url": "https://bluelinenote.app/#investigator-suite",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "inLanguage": ["en", "es"],
@@ -87,7 +87,7 @@
     "name": "Claim Notes",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A claim documentation application for independent and staff insurance adjusters. One record per claim with photographs, scanned identification, an audit activity log, and PDF export. Encrypted backup, app lock, English and Spanish.",
+    "description": "A claim documentation application for independent and staff insurance adjusters. FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver's license barcode scanning, a readiness check, an audit activity log, and PDF export. Encrypted backup, app lock, English and Spanish. Try it free, then a one-time purchase.",
     "url": "https://bluelinenote.app/#claim-notes",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "inLanguage": ["en", "es"],
@@ -2193,7 +2193,7 @@
             <li>Officers pick from NIBRS-coded offenses and a matching <strong>narrative template</strong> populates to help</li>
             <li>A <strong>NIBRS XML file</strong> your RMS personnel review before submission &mdash; requirements vary by state</li>
             <li>Cleaner data for <strong>faster crime stats</strong>, so command can deploy where it&rsquo;s needed most</li>
-            <li>A <strong>private agency portal</strong> where your own staff assign and reclaim seats</li>
+            <li>A <strong>private agency portal</strong> with full visibility of your seats</li>
           </ul>
         </div>
 
@@ -2220,7 +2220,7 @@
       <div class="shell trust-grid">
         <div class="trust-item">iOS + Android</div>
         <div class="trust-item">Offline-capable</div>
-        <div class="trust-item">Agency self-service portal</div>
+        <div class="trust-item">Private agency portal</div>
         <div class="trust-item">30-day agency pilot</div>
         <div class="trust-item">MMUCC-informed crash fields</div>
       </div>
@@ -2337,37 +2337,53 @@
             <div class="feature-row reveal">
               <div class="feature-icon">01</div>
               <div>
-                <h3>Structured incident documentation</h3>
-                <p>Organized incident, victim, witness, suspect, vehicle, property, and narrative capture.</p>
+                <h3>Incident and crash reports, step by step</h3>
+                <p>Guided incident reports with NIBRS data, and crash reports with MMUCC crash coding. Offense-specific narrative templates populate into the narrative.</p>
               </div>
             </div>
 
             <div class="feature-row reveal">
               <div class="feature-icon">02</div>
               <div>
-                <h3>OCR scanning and voice dictation</h3>
-                <p>Reduce manual entry by scanning identification and dictating notes directly into the case workflow.</p>
+                <h3>Arrest and domestic violence supplementals</h3>
+                <p>Arrest and DV supplemental reports, step by step, with the same consistent structure as incident and crash reports.</p>
               </div>
             </div>
 
             <div class="feature-row reveal">
               <div class="feature-icon">03</div>
               <div>
-                <h3>Crash documentation and V.E.R.A.</h3>
-                <p>Capture crash details and create structured scene diagrams from the same application.</p>
+                <h3>OCR scanning and voice dictation</h3>
+                <p>Reduce manual entry by scanning identification and dictating notes directly into the report. Quick notes hold photos and dictation.</p>
               </div>
             </div>
 
             <div class="feature-row reveal">
               <div class="feature-icon">04</div>
               <div>
-                <h3>Report review and PDF export</h3>
-                <p>Review report readiness and produce a clear document for supervisor or agency handoff.</p>
+                <h3>V.E.R.A. crash reconstruction</h3>
+                <p>Aerial scene mapping, multi-vehicle reconstruction, impact points, vehicle paths, and replay, in Tactical and Clear View modes.</p>
               </div>
             </div>
 
             <div class="feature-row reveal">
               <div class="feature-icon">05</div>
+              <div>
+                <h3>AI report review and PDF export</h3>
+                <p>AI report review flags what still needs attention, so the report goes out complete as a clear PDF with on-scene signatures.</p>
+              </div>
+            </div>
+
+            <div class="feature-row reveal">
+              <div class="feature-icon">06</div>
+              <div>
+                <h3>Drafts and Completed</h3>
+                <p>Reports save as you go. Finish with Archive or send as PDF, and case numbers lock once saved to prevent mistakes. Free sample reports show what a completed report looks like.</p>
+              </div>
+            </div>
+
+            <div class="feature-row reveal">
+              <div class="feature-icon">07</div>
               <div>
                 <h3>On-device insights</h3>
                 <p>Cross-reference information against an officer’s own saved reports without using an external database.</p>
@@ -2375,7 +2391,7 @@
             </div>
 
             <div class="feature-row reveal">
-              <div class="feature-icon">06</div>
+              <div class="feature-icon">08</div>
               <div>
                 <h3>VIN Search</h3>
                 <p>Type, speak, paste, or scan a VIN through the windshield. The VIN is checked on the device, then decoded from NHTSA&rsquo;s public vehicle data &mdash; only the VIN is sent, and every search is saved on the phone.</p>
@@ -2571,9 +2587,9 @@
           </p>
 
           <div class="agency-points">
-            <div class="agency-point reveal">A private agency portal your own staff control</div>
-            <div class="agency-point reveal">Agency code activation and seat assignment</div>
-            <div class="agency-point reveal">Ability to reclaim or transfer seats</div>
+            <div class="agency-point reveal">A private agency portal with full visibility of your seats</div>
+            <div class="agency-point reveal">Agency code activation</div>
+            <div class="agency-point reveal">Seat changes requested through the portal</div>
             <div class="agency-point reveal">Department branding and report letterhead</div>
             <div class="agency-point reveal">Custom case-number and workflow configuration</div>
             <div class="agency-point reveal">Small-team evaluation and deployment support</div>
@@ -2630,24 +2646,23 @@
     <section class="section" id="portal">
       <div class="shell">
         <div class="eyebrow reveal">Agency portal</div>
-        <h2 class="section-heading reveal">Your department controls its own seats.</h2>
+        <h2 class="section-heading reveal">Full visibility of your agency&rsquo;s seats.</h2>
         <p class="section-copy reveal">
-          Licensed agencies get a private portal. Your authorized point of contact signs in and manages
-          the agency&rsquo;s roster directly &mdash; assign a seat the day a new officer needs it, reclaim
-          one the day someone transfers out. No support ticket. No waiting on a vendor. No phone tag.
+          Licensed agencies get a private portal. Your authorized point of contact signs in, sees every
+          seat on the agency&rsquo;s roster, and requests changes when an officer joins or leaves.
         </p>
 
         <div class="security-grid">
           <article class="security-card surface reveal">
-            <span class="mini">Self-service</span>
-            <h3>Assign a seat when the officer needs it.</h3>
-            <p>Your point of contact assigns an open seat and passes the officer their activation key. New hire on Monday, working on Monday &mdash; your roster does not sit in someone else&rsquo;s queue.</p>
+            <span class="mini">Visibility</span>
+            <h3>See every seat at a glance.</h3>
+            <p>Your point of contact sees every seat and who it is assigned to, so the agency always knows where its licenses stand.</p>
           </article>
 
           <article class="security-card surface reveal">
             <span class="mini">Turnover</span>
-            <h3>Reclaim a seat the day someone leaves.</h3>
-            <p>Transfers, retirements, separations. Cancel the seat and it returns to your available pool. The seat is re-keyed automatically, so the departing officer&rsquo;s key stops working.</p>
+            <h3>Request changes when officers join or leave.</h3>
+            <p>New hires, transfers, retirements, separations. Submit the change from the portal.</p>
           </article>
 
           <article class="security-card surface reveal">
@@ -2674,11 +2689,6 @@
             <p>The portal manages licensing. It has no path to officer drafts, reports, photos, or narratives. That content stays on the officer&rsquo;s device until transmitted to your agency, where neither the portal nor BlueLineNote can reach it.</p>
           </article>
         </div>
-
-        <p class="section-copy reveal" style="margin-top:36px;">
-          Requests submitted through the portal are reviewed and applied by BlueLineNote, then reflected
-          back to your agency &mdash; so your roster stays accurate and every change stays documented.
-        </p>
 
         <a class="btn primary reveal" href="#agency-form" style="margin-top:28px;">Request an agency demonstration</a>
       </div>
@@ -2708,7 +2718,7 @@
           <article class="standard-card reveal">
             <span>Everything included</span>
             <h3>The full product, not a trimmed trial.</h3>
-            <p>Full Pro features, your agency branding on exported PDFs, and your own self-service portal for assigning and reclaiming seats &mdash; the same deployment a paying agency runs.</p>
+            <p>Full Pro features, your agency branding on exported PDFs, and your own agency portal with full visibility of your seats &mdash; the same deployment a paying agency runs.</p>
           </article>
 
           <article class="standard-card reveal">
@@ -2786,7 +2796,7 @@
             <li>Full Pro features &mdash; no trimmed agency edition</li>
             <li>Agency branding and letterhead on exported reports</li>
             <li>Setup and onboarding &mdash; seats, branding, and portal access configured for you</li>
-            <li>A private portal where your point of contact assigns and reclaims seats directly</li>
+            <li>A private portal where your point of contact sees every seat and requests changes</li>
             <li>A full activity trail &mdash; every seat change recorded with who requested it and when</li>
             <li>Seat transfers at no cost when officers join or leave</li>
             <li>Custom case-number formatting and workflow configuration</li>
@@ -2806,7 +2816,7 @@
         <p class="section-copy reveal" style="margin-top:34px;">
           Agencies that need a formal quote, W-9, or vendor documentation for procurement can request
           it at sales@bluelinenote.app. Individual officers can download BlueLineNote directly from the
-          App Store or Google Play.
+          App Store or Google Play, see free samples of completed reports, and start with a 7-day free trial.
         </p>
 
         <div class="download-row reveal">
@@ -2858,18 +2868,23 @@
           <p class="section-copy reveal">
             Built for private investigators and investigators working cases rather than calls.
             Open a case folder and everything about that case lives in one place &mdash; people,
-            notes, photographs, timeline, and the identification you scanned along the way. No
-            more one case spread across a camera roll, a voice memo, and a legal pad.
+            notes, photographs, timeline, interviews, surveillance logs, and the documents you
+            scanned along the way. No more one case spread across a camera roll, a voice memo,
+            and a legal pad.
           </p>
 
           <ul class="is-points reveal" aria-label="What Investigator Suite does">
-            <li>Scan a U.S. driver&rsquo;s license and the barcode is read <strong>on the device</strong> &mdash; name, date of birth, license number, address</li>
+            <li>A <strong>case dashboard</strong> &mdash; New, Active, Pending, Closed, Archived &mdash; with tasks, open leads and pending interviews</li>
+            <li><strong>One search</strong> across cases, people, notes, leads and interviews</li>
+            <li>A <strong>relationship map</strong> of the people, phones, addresses and vehicles that link your cases</li>
+            <li>Scan an ID and the text is read <strong>on the device</strong> &mdash; name, date of birth, ID number, address</li>
             <li>Dictate a note when your hands are full; it lands straight in the folder</li>
-            <li><strong>Face ID lock</strong>, and an encrypted backup only you can open</li>
-            <li>Export a case as a PDF in <strong>English or Spanish</strong></li>
+            <li>Due dates, task reminders, and an <strong>automatic activity log</strong> of every change</li>
+            <li>Export as a <strong>PDF, Word document, or text</strong>, plus an interview summary, in <strong>English or Spanish</strong></li>
+            <li><strong>App lock</strong>, and an encrypted backup only you can open</li>
             <li>The app <strong>looks nobody up</strong> &mdash; you record your own work</li>
             <li><strong>VIN Search</strong> decodes a vehicle from NHTSA&rsquo;s public data; only the VIN is sent</li>
-            <li><strong>Android:</strong> 7-day free trial, then monthly or yearly. <strong>iPhone:</strong> three case folders free, then one payment.</li>
+            <li><strong>Investigator Suite Pro:</strong> monthly or yearly subscription with a 7-day free trial for new subscribers. Folders already on your device stay open to browse and export.</li>
           </ul>
 
           <div class="download-row reveal">
@@ -2925,19 +2940,31 @@
           <article class="standard-card reveal">
             <span>Read it, don&rsquo;t type it</span>
             <h3>On-device ID scanning</h3>
-            <p>Capture the front of a license, then hold the barcode on the back up to the camera. It is read on the device, and you check it before it saves.</p>
+            <p>Photograph a driver&rsquo;s license or ID card and the text is read on the device. You check it before it goes in.</p>
           </article>
 
           <article class="standard-card reveal">
             <span>Locked and local</span>
-            <h3>Face ID, and nothing leaves</h3>
-            <p>Require Face ID, Touch ID, or a passcode to open the app. Case content stays on the device, and the encrypted backup is a single password-protected file only you can open.</p>
+            <h3>App lock, and nothing leaves</h3>
+            <p>Require Face ID, a fingerprint, or your passcode to open the app. It re-locks when you put the phone down. Case content stays on the device, and the encrypted backup is a single password-protected file only you can open.</p>
           </article>
 
           <article class="standard-card reveal">
             <span>Bilingual, in full</span>
             <h3>English and Spanish</h3>
             <p>Switch language any time and the exported record follows &mdash; the same case, produced in whichever language it needs to be read in.</p>
+          </article>
+
+          <article class="standard-card reveal">
+            <span>See the connections</span>
+            <h3>Relationship map</h3>
+            <p>See the people, phone numbers, addresses and vehicles that link your cases. Enter someone who is already in another case and the app tells you.</p>
+          </article>
+
+          <article class="standard-card reveal">
+            <span>Optional, for private investigators</span>
+            <h3>Pro + Billing</h3>
+            <p>Branded invoices from inside each case, with every line and total worked out. Track retainers, payment stages and payments, and log hours, mileage (optional GPS) and expenses. Currently on Android. The app never processes payments.</p>
           </article>
         </div>
       </div>
@@ -2949,19 +2976,22 @@
           <div class="eyebrow reveal">A standalone app from BlueLineNote LLC</div>
           <h2 class="section-heading reveal">Claim Notes</h2>
           <p class="section-copy reveal">
-            A standalone app built for independent and staff insurance adjusters, available on iPhone and Android. Each claim gets one record &mdash;
-            the loss details, photographs, scanned identification, and a log of what was done and when &mdash;
-            ready to export as a PDF.
+            A standalone app built for independent and staff insurance adjusters, available on iPhone and Android.
+            Create FNOL (First Notice of Loss) reports at the scene, keep every detail of the claim together &mdash;
+            vehicles, parties, property damage, photographs, scanned identification, and a log of what was done
+            and when &mdash; and export a professional PDF without switching apps.
           </p>
 
           <div class="agency-points">
-            <div class="agency-point reveal">One record per claim, with photographs kept as evidence</div>
-            <div class="agency-point reveal">ID scanning: front of the license, then the barcode on the back</div>
-            <div class="agency-point reveal">Built-in review flags what the claim is still missing</div>
-            <div class="agency-point reveal">An activity log for audits that cannot be deleted, only exported</div>
-            <div class="agency-point reveal">Encrypted, password-protected backup and app lock</div>
-            <div class="agency-point reveal">Full English and Spanish</div>
-            <div class="agency-point reveal">Three claims and three PDF exports free, then one payment</div>
+            <div class="agency-point reveal">Vehicles, drivers, owners, occupants, and injured parties</div>
+            <div class="agency-point reveal">Property damage with photographs kept as evidence</div>
+            <div class="agency-point reveal">Supplemental reports linked to the original claim</div>
+            <div class="agency-point reveal">Scan the barcode on a U.S. or Canadian driver&rsquo;s license or ID; scan now and attach it to a claim later</div>
+            <div class="agency-point reveal">A readiness check shows what is still missing before you send</div>
+            <div class="agency-point reveal">An activity log for audits that cannot be edited or deleted, only exported</div>
+            <div class="agency-point reveal">Encrypted, password-protected backup, and Face ID or fingerprint lock</div>
+            <div class="agency-point reveal">Full English and Spanish &mdash; reports follow the language you choose</div>
+            <div class="agency-point reveal">Try it free, then unlock once &mdash; no subscription</div>
           </div>
 
           <div class="download-row reveal">
@@ -3058,7 +3088,7 @@
 
           <details class="reveal">
             <summary>Who manages our seats once we are licensed?</summary>
-            <p>Your agency does. Licensed agencies get a private portal where your authorized point of contact can view every seat and activation key, assign an open seat to an officer, reclaim a seat when someone leaves, and request additional seats. Canceled seats are re-keyed automatically, so the old key stops working. Every action is recorded and visible to your agency.</p>
+            <p>Licensed agencies get a private portal where your authorized point of contact sees every seat and requests seat changes or additional seats. Every request is recorded and visible to your agency.</p>
           </details>
 
           <details class="reveal">
@@ -3088,7 +3118,7 @@
 
           <details class="reveal">
             <summary>What is Investigator Suite, and is it included in our agency seats?</summary>
-            <p>Investigator Suite is a separate application from the same company, built for private investigators and investigators working cases rather than calls. It organizes a case into one folder &mdash; people, notes, photographs, timeline, scanned identification &mdash; with on-device ID scanning, VIN Search, dictation, a Face ID lock, encrypted backup, and full English and Spanish. It is a separate purchase: an agency BlueLineNote seat does not include it, and it is not required to use BlueLineNote. On Android it starts with a 7-day free trial, then a monthly or yearly subscription. On iPhone the first three case folders are free, then one payment unlocks it.</p>
+            <p>Investigator Suite is a separate application from the same company, built for private investigators and investigators working cases rather than calls. It organizes a case into one folder &mdash; people, notes, photographs, timeline, interviews, surveillance logs, scanned identification &mdash; with a case dashboard, search, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, PDF and Word export, app lock, encrypted backup, and full English and Spanish. It is a separate purchase: an agency BlueLineNote seat does not include it, and it is not required to use BlueLineNote. Investigator Suite Pro is a monthly or yearly subscription with a 7-day free trial for new subscribers. Private investigators who bill clients can choose the optional Pro + Billing plan, currently on Android.</p>
           </details>
 
           <details class="reveal">
@@ -3098,7 +3128,7 @@
 
           <details class="reveal">
             <summary>What is Claim Notes?</summary>
-            <p>Claim Notes is a standalone application from the same company, built for independent and staff insurance adjusters and available on iPhone and Android. Each claim gets one record with photographs, scanned identification, a built-in review of missing information, an activity log that cannot be deleted, and PDF export, in English or Spanish. The first three claims and three PDF exports are free, then one payment unlocks it. It is separate from BlueLineNote and not included in agency seats.</p>
+            <p>Claim Notes is a standalone application from the same company, built for independent and staff insurance adjusters and available on iPhone and Android. It creates FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver&rsquo;s license barcode scanning, a readiness check for missing information, an activity log that cannot be edited or deleted, and PDF export, in English or Spanish. You can try it free, then a one-time purchase unlocks the full app &mdash; no subscription. It is separate from BlueLineNote and not included in agency seats.</p>
           </details>
         </div>
       </div>
