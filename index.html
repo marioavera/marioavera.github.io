@@ -2627,6 +2627,11 @@
             <div class="agency-point reveal">Custom case-number and workflow configuration</div>
             <div class="agency-point reveal">Small-team evaluation and deployment support</div>
           </div>
+
+          <p class="section-copy reveal" style="margin-top:24px;">
+            Agency access and official branding are available only to verified law enforcement agencies in the United States.
+            Requests should come from an official .gov email address.
+          </p>
         </div>
 
         <div class="quote-card surface reveal" id="agency-form">
@@ -2646,8 +2651,8 @@
               </div>
 
               <div>
-                <label for="q-email">Work email</label>
-                <input id="q-email" type="email" placeholder="name@agency.gov" required />
+                <label for="q-email">Work email (.gov required)</label>
+                <input id="q-email" type="email" placeholder="name@agency.gov" pattern="[^@\s]+@[^@\s]+\.[gG][oO][vV]" title="Please use your agency's official .gov email address." required />
               </div>
             </div>
 
@@ -2671,6 +2676,7 @@
             <button type="submit" class="btn primary">Request a conversation</button>
           </form>
 
+          <p class="form-note">No .gov address? <a href="mailto:support@bluelinenote.app?subject=Agency%20Verification" style="text-decoration:underline;">Contact us</a> and we will verify your agency another way.</p>
           <p class="form-note">Prefer email? Contact support@bluelinenote.app</p>
         </div>
       </div>
@@ -2786,6 +2792,7 @@
             <p>
               Agency deployments can use department branding, letterhead, case-number formatting,
               and configured report presentation so exported documents look consistent with the organization using them.
+              Official agency branding is exclusive to verified United States law enforcement agencies.
             </p>
             <a class="btn secondary" href="#agency-form">Discuss agency configuration</a>
           </article>
@@ -2883,6 +2890,12 @@
           Agencies that need a formal quote, W-9, or vendor documentation for procurement can request
           it at sales@bluelinenote.app. Individual officers can download BlueLineNote directly from the
           App Store or Google Play, see free samples of completed reports, and start with a 7-day free trial.
+        </p>
+
+        <p class="section-copy reveal" style="margin-top:18px;">
+          <strong>Agency branding is exclusive to United States law enforcement.</strong> Anyone can use BlueLineNote&reg;.
+          Official agency branding on reports is available only to verified law enforcement agencies in the United States.
+          All other reports carry a generic banner and a draft watermark.
         </p>
 
         <div class="download-row reveal">
@@ -3402,6 +3415,7 @@
       <div class="footer-copy">
         BlueLineNote LLC<br />
         Field documentation for law enforcement<br />
+        Official agency branding is available only to verified U.S. law enforcement agencies.<br />
         © 2026 BlueLineNote LLC<br />
         BlueLineNote&reg; is a registered trademark.
       </div>
