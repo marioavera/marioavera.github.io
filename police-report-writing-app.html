@@ -16,13 +16,13 @@
   <title>Police Report Writing App for Officers | BlueLineNote</title>
   <meta
     name="description"
-    content="A police report writing app for officers who document on the device instead of at the station. Incident reports come out NIBRS-coded, crash reports MMUCC-coded, on agency letterhead. Works offline. iOS and Android."
+    content="A police report writing app for officers who document on the device instead of at the station. Incident reports come out NIBRS-coded and crash reports MMUCC-coded, with agency letterhead on incident reports for licensed agencies. Core documentation works offline. iOS and Android."
   />
   <link rel="canonical" href="https://bluelinenote.app/police-report-writing-app.html" />
 
   <meta name="theme-color" content="#1b1b18" />
   <meta property="og:title" content="Police Report Writing App for Officers | BlueLineNote" />
-  <meta property="og:description" content="Document on the device instead of at the station. NIBRS-coded incident reports, MMUCC-coded crash reports, agency letterhead, offline capable." />
+  <meta property="og:description" content="Document on the device instead of at the station. NIBRS-coded incident reports, MMUCC-coded crash reports, offline capable." />
   <meta property="og:image" content="https://bluelinenote.app/logo.png?v=2" />
   <meta property="og:url" content="https://bluelinenote.app/police-report-writing-app.html" />
   <meta property="og:type" content="website" />
@@ -38,7 +38,7 @@
     "name": "BlueLineNote",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A police report writing app for law enforcement officers. Officers document incidents and crashes on the device; output is NIBRS-coded and MMUCC-coded on agency letterhead.",
+    "description": "A police report writing app for law enforcement officers. Officers document incidents and crashes on the device; incident reports are NIBRS-coded and crash reports are MMUCC-coded.",
     "url": "https://bluelinenote.app/police-report-writing-app.html",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "downloadUrl": [
@@ -62,7 +62,7 @@
         "name": "Does the app write the report for the officer?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. The officer writes the narrative. BlueLineNote provides the structure, the coded fields, and a review pass that flags what is missing. Every field starts blank and is populated by the officer."
+          "text": "No. The officer controls the narrative. Optional templates and a crash draft give a starting point, and the officer reviews and edits every word. BlueLineNote provides the structure, the coded fields, and a review pass that flags what is missing."
         }
       },
       {
@@ -86,7 +86,7 @@
         "name": "What stays on the device?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The officer's draft. It leaves the device as a PDF, with a NIBRS-structured HTML file for RMS personnel to review. The report exists once the agency processes and files it."
+          "text": "The officer's draft. It leaves the device as a PDF, with a NIBRS-structured XML file for RMS personnel to review. The report exists once the agency processes and files it."
         }
       },
       {
@@ -94,7 +94,7 @@
         "name": "Can an individual officer use it, or is it agency only?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Both. Individual officers can download it from the App Store or Google Play. Agencies license seats directly, which adds agency letterhead, a management portal, and configuration."
+          "text": "Both. Individual officers can download it from the App Store or Google Play. Agencies license seats directly, which adds agency letterhead on incident reports and a management portal."
         }
       }
     ]
@@ -391,8 +391,8 @@
         <p class="lede">
           BlueLineNote is a police report writing app for officers who document the incident on the
           device while they are still working it, instead of rebuilding it from notes and memory at a
-          station computer hours later. Incident reports come out NIBRS-coded, crash reports
-          MMUCC-coded, on the agency&rsquo;s letterhead.
+          station computer hours later. Incident reports come out NIBRS-coded and crash reports
+          MMUCC-coded.
         </p>
         <div class="hero-actions">
           <a class="btn primary" href="/#pilot">Start a 30-day agency pilot</a>
@@ -450,7 +450,7 @@
             <article class="step">
               <div class="no">Step 04</div>
               <h3>Export</h3>
-              <p>A clean PDF on agency letterhead, plus a NIBRS-structured HTML file for records personnel to review.</p>
+              <p>A clean PDF, plus a NIBRS-structured XML file for records personnel to review. Licensed agencies get their letterhead on incident reports and their agency name on crash reports.</p>
             </article>
           </div>
         </div>
@@ -459,15 +459,15 @@
 
     <section class="section">
       <div class="narrow">
-        <div class="eyebrow">What it does not do</div>
-        <h2>The officer writes the narrative</h2>
+        <div class="eyebrow">The narrative</div>
+        <h2>The officer controls the narrative</h2>
         <p>
-          BlueLineNote does not generate the narrative. Every field in the application starts blank and
-          is populated by the officer. What the application contributes is structure &mdash; coded
+          Optional templates and a crash draft give a starting point, and the officer reviews and edits
+          every word. What the application contributes is structure &mdash; coded
           fields, consistent organization, and a check for what is missing.
         </p>
         <p>
-          That is a deliberate design decision rather than a missing feature. A narrative has to be
+          That is a deliberate design decision. A narrative has to be
           something the officer can source, explain, and testify to, sentence by sentence, possibly
           years later. Anything that puts words in the report the officer cannot account for moves the
           cost of the paperwork rather than removing it.
@@ -488,7 +488,7 @@
           person, and injury-severity fields through a guided mobile workflow built on MMUCC.
         </p>
         <p>
-          Alongside the PDF, the application produces a NIBRS-structured HTML file. Records personnel
+          Alongside the PDF, the application produces a NIBRS-structured XML file. Records personnel
           review it and, subject to the RMS&rsquo;s link capabilities, may use it for injection into
           the system of record. BlueLineNote does not submit to NIBRS and does not write to the RMS.
           Final validation, acceptance, and submission requirements vary by state and agency.
@@ -521,10 +521,9 @@
         <h2>Individual officers and licensed agencies</h2>
         <p>
           An individual officer can download BlueLineNote from the App Store or Google Play and use it
-          on their own device. Agencies license seats directly, which adds department branding and
-          letterhead on exported reports, custom case-number formatting, and a private portal where
-          the agency&rsquo;s own point of contact assigns and reclaims seats without going through a
-          vendor.
+          on their own device. Agencies license seats directly, which adds agency letterhead on
+          incident reports, the agency name on crash reports, and a private portal where the
+          agency&rsquo;s own point of contact sees every seat and requests changes.
         </p>
         <div class="store-row">
           <a href="https://apps.apple.com/us/app/bluelinenote-field-notes/id6761442561" target="_blank" rel="noopener" class="store-badge" aria-label="Download on the App Store">
@@ -551,7 +550,7 @@
         <div class="faq">
           <details>
             <summary>Does the app write the report for me?</summary>
-            <p>No. You write the narrative. BlueLineNote provides the structure, the coded fields, and a review pass that flags what is missing. Every field starts blank and is populated by you.</p>
+            <p>No. You control the narrative. Optional templates and a crash draft give a starting point, and you review and edit every word. BlueLineNote provides the structure, the coded fields, and a review pass that flags what is missing.</p>
           </details>
           <details>
             <summary>Does it work without a signal?</summary>
@@ -563,11 +562,11 @@
           </details>
           <details>
             <summary>What stays on the device?</summary>
-            <p>Your draft. It leaves the device as a PDF, with a NIBRS-structured HTML file for records personnel to review. The report exists once the agency processes and files it.</p>
+            <p>Your draft. It leaves the device as a PDF, with a NIBRS-structured XML file for records personnel to review. The report exists once the agency processes and files it.</p>
           </details>
           <details>
             <summary>Can I use it if my agency has not licensed it?</summary>
-            <p>Yes. Individual officers can download it directly from the App Store or Google Play. Agency licensing adds letterhead, configuration, and the management portal.</p>
+            <p>Yes. Individual officers can download it directly from the App Store or Google Play. Agency licensing adds letterhead on incident reports and the management portal.</p>
           </details>
           <details>
             <summary>Does it guarantee NIBRS or MMUCC acceptance?</summary>
