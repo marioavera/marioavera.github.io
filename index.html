@@ -15,7 +15,7 @@
   <title>BlueLineNote | NIBRS and MMUCC Reporting for Law Enforcement Agencies</title>
   <meta
     name="description"
-    content="A mobile reporting system for police agencies. Officers draft incident and crash reports on the PD-issued device; reports come out NIBRS-coded and MMUCC-coded on your agency letterhead. Sits in front of your RMS, not in place of it. Also makers of Investigator Suite, a case documentation app for investigators, ClaimNext, a claim documentation app for insurance adjusters, and DutyNext, a police scheduler for officers."
+    content="A mobile reporting system for police agencies. Officers draft incident and crash reports on the PD-issued device; incident reports come out NIBRS-coded on your agency letterhead, and crash reports come out MMUCC-coded. Sits in front of your RMS, not in place of it. Also makers of Investigator Suite, a case documentation app for investigators, ClaimNext, a claim documentation app for insurance adjusters, and DutyNext, a police scheduler for officers."
   />
   <meta name="google-site-verification" content="3uuBkNSX73JmQw50X6nnjQklkWIZ3uU4m1b0os3ABGU" />
   <meta name="keywords" content="law enforcement field reporting app, police report writing app, NIBRS documentation app, MMUCC crash reporting app, police agency software, agency seat management portal, private investigator case management app, investigator case documentation, ID scanner app for investigators, insurance claim documentation app, ClaimNext adjuster app, VIN search app, police scheduler app, police shift schedule app, DutyNext" />
@@ -39,7 +39,7 @@
     "name": "BlueLineNote",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A mobile reporting system for law enforcement agencies. Officers draft incident and crash reports on the PD-issued device; reports come out NIBRS-coded and MMUCC-coded on agency letterhead, in front of the agency RMS.",
+    "description": "A mobile reporting system for law enforcement agencies. Officers draft incident and crash reports on the PD-issued device; incident reports come out NIBRS-coded on agency letterhead and crash reports come out MMUCC-coded, in front of the agency RMS.",
     "url": "https://bluelinenote.app",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "downloadUrl": [
@@ -60,7 +60,7 @@
     "name": "Investigator Suite",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A case documentation application for private investigators and law enforcement investigators. Case folders hold people, notes, photographs, timeline, interviews, surveillance logs, and scanned identification. Case dashboard, search across every case, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, an automatic activity log, PDF and Word export, app lock, encrypted backup, English and Spanish. Optional Billing for private investigators. No account and no cloud. Nothing about a person is looked up; the one outside request is VIN Search, which sends only the VIN to NHTSA's public vehicle decoder.",
+    "description": "A case documentation application for private investigators and law enforcement investigators. Case folders hold people, notes, photographs, timeline, interviews, surveillance logs, and scanned identification. Case dashboard, search across every case, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, an automatic activity log, PDF and Word export, app lock, encrypted backup, English and Spanish. Optional Billing for private investigators. No account and no cloud. Nothing about a person is looked up. Address lookup, VIN Search and phone dictation may use outside services.",
     "url": "https://bluelinenote.app/#investigator-suite",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "inLanguage": ["en", "es"],
@@ -87,7 +87,7 @@
     "name": "ClaimNext",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "iOS, Android",
-    "description": "A claim documentation application for independent and staff insurance adjusters. FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver's license barcode scanning, VIN Search, a readiness check, an audit activity log, and PDF export. Encrypted backup, app lock, English and Spanish. ClaimNext Pro is a monthly or yearly subscription.",
+    "description": "A claim documentation application for independent and staff insurance adjusters. FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver's license barcode scanning, VIN Search, a readiness check, an activity log of saved claims, and PDF export. Encrypted backup, app lock, English and Spanish. ClaimNext Pro is a monthly or yearly subscription.",
     "url": "https://bluelinenote.app/#claim-notes",
     "image": "https://bluelinenote.app/logo.png?v=2",
     "inLanguage": ["en", "es"],
@@ -2402,8 +2402,8 @@
             <div class="feature-row reveal">
               <div class="feature-icon">05</div>
               <div>
-                <h3>AI report review and PDF export</h3>
-                <p>AI report review flags what still needs attention, so the report goes out complete as a clear PDF with on-scene signatures.</p>
+                <h3>Report review and PDF export</h3>
+                <p>Report review flags what still needs attention, so the report goes out more complete as a clear PDF with on-scene signatures.</p>
               </div>
             </div>
 
@@ -2473,7 +2473,7 @@
           <article class="security-card surface reveal">
             <span class="mini">External systems</span>
             <h3>No connection to CJIS systems.</h3>
-            <p>BlueLineNote does not connect to NCIC, III, or any CJIS system, and receives no data from them. Information in a draft is entered by the officer. The one outside lookup is the optional VIN Search, which sends only a VIN to NHTSA&rsquo;s public vPIC decoder and returns vehicle specifications &mdash; nothing about the owner. The device remains subject to your agency&rsquo;s mobile device management, encryption, and access-control policy, as it already is for every application on it.</p>
+            <p>BlueLineNote does not connect to NCIC, III, or any CJIS system, and receives no data from them. Information in a draft is entered by the officer. The app never looks anyone up. Maps, address lookup, weather, VIN Search and phone dictation may use outside services. VIN Search sends only a VIN to NHTSA&rsquo;s public decoder and returns vehicle specifications &mdash; nothing about the owner. The device remains subject to your agency&rsquo;s mobile device management, encryption, and access-control policy, as it already is for every application on it.</p>
           </article>
 
           <article class="security-card surface reveal">
@@ -2522,9 +2522,9 @@
             </div>
             <div class="guardrail-answer">
               <span class="cell-label">How BlueLineNote solves it</span>
-              <span class="mini">Zero network touch</span>
+              <span class="mini">No CJIS connection</span>
               <h3>The app does not query or connect to state or federal criminal justice databases.</h3>
-              <p>No NCIC, no III, no state CJIS interface. Nothing is received from those systems. Draft content is entered by the officer; the only outside request is the optional VIN Search, which sends a VIN to NHTSA&rsquo;s public decoder for vehicle specifications. Your LASO or state CJIS Systems Officer remains the authority on how the policy applies in your state, and we are glad to work through it with them.</p>
+              <p>No NCIC, no III, no state CJIS interface. Nothing is received from those systems. The app never looks anyone up. Maps, address lookup, weather, VIN Search and phone dictation may use outside services. Your LASO or state CJIS Systems Officer remains the authority on how the policy applies in your state, and we are glad to work through it with them.</p>
             </div>
           </div>
 
@@ -2537,9 +2537,9 @@
             </div>
             <div class="guardrail-answer">
               <span class="cell-label">How BlueLineNote solves it</span>
-              <span class="mini">Zero cloud footprint</span>
-              <h3>No draft text, photos, or voice dictations are uploaded to external cloud servers.</h3>
-              <p>BlueLineNote provides no cloud storage and keeps no server-side copy of draft or report content. Our servers see a device identifier and, for metered features, usage counts &mdash; nothing an officer typed, photographed, or dictated. Anonymous usage analytics are optional, and users can turn them off in the app. There is no vendor-side repository to breach, subpoena, or produce.</p>
+              <span class="mini">No BlueLineNote cloud</span>
+              <h3>Your reports are never sent to BlueLineNote.</h3>
+              <p>Your reports stay on your device unless you share them or back them up yourself. We keep no server-side copy of draft or report content. Dictation uses your phone&rsquo;s own speech service, and Apple or Google may process the audio. Our servers see a device identifier and, for metered features, usage counts &mdash; nothing an officer typed, photographed, or dictated. Anonymous usage analytics are optional, and users can turn them off in the app. There is no vendor-side repository to breach, subpoena, or produce.</p>
             </div>
           </div>
 
@@ -2596,7 +2596,7 @@
           <article class="standard-card reveal">
             <span>A defined role</span>
             <h3>A mobile reporting system</h3>
-            <p>The DOJ Bureau of Justice Assistance <em>Standard Functional Specifications for Law Enforcement Records Management Systems</em>, developed by LEITSC, lists a mobile reporting system as a standard internal data exchange for incident reporting and traffic accident reporting. That is the role BlueLineNote occupies. There is no federal certification program for this category, and the specification describes a role rather than endorsing any product.</p>
+            <p>The DOJ Bureau of Justice Assistance <em>Standard Functional Specifications for Law Enforcement Records Management Systems</em>, Version I, developed by LEITSC, lists a mobile reporting system as a standard internal data exchange for incident reporting and traffic accident reporting. That is the role BlueLineNote occupies. There is no federal certification program for this category, and the specification describes a role rather than endorsing any product.</p>
             <a class="standard-link" href="/police-report-writing-app.html">More on the report writing app &rarr;</a>
           </article>
 
@@ -2624,7 +2624,6 @@
             <div class="agency-point reveal">Agency code activation</div>
             <div class="agency-point reveal">Seat changes requested through the portal</div>
             <div class="agency-point reveal">Department branding and report letterhead</div>
-            <div class="agency-point reveal">Custom case-number and workflow configuration</div>
             <div class="agency-point reveal">Small-team evaluation and deployment support</div>
           </div>
 
@@ -2790,8 +2789,7 @@
           <article class="report-copy-card surface reveal">
             <h3>Custom agency presentation</h3>
             <p>
-              Agency deployments can use department branding, letterhead, case-number formatting,
-              and configured report presentation so exported documents look consistent with the organization using them.
+              Incident reports are exported on your agency letterhead. Crash reports show your agency name.
               Official agency branding is exclusive to verified United States law enforcement agencies.
             </p>
             <a class="btn secondary" href="#agency-form">Discuss agency configuration</a>
@@ -2836,12 +2834,11 @@
           <h3>Every seat includes</h3>
           <ul class="includes-list">
             <li>Full Pro features &mdash; no trimmed agency edition</li>
-            <li>Agency branding and letterhead on exported reports</li>
+            <li>Agency letterhead on incident reports, and your agency name on crash reports</li>
             <li>Setup and onboarding &mdash; seats, branding, and portal access configured for you</li>
             <li>A private portal where your point of contact sees every seat and requests changes</li>
             <li>A full activity trail &mdash; every seat change recorded with who requested it and when</li>
             <li>Seat transfers at no cost when officers join or leave</li>
-            <li>Custom case-number formatting and workflow configuration</li>
             <li>Email support for your point of contact</li>
           </ul>
           <p class="includes-note">
@@ -2857,7 +2854,7 @@
               <div class="label">Agency laptops</div>
               <div class="price" style="font-size:1.25rem;">Windows &amp; Mac</div>
               <p>
-                A desktop version of BlueLineNote for department laptops, for agencies only. Every
+                Agency laptop versions are built to order. Contact us to confirm availability for your devices. Every
                 deployment is scoped to your agency&rsquo;s devices and how your officers share them, then
                 quoted as a one-time platform fee plus yearly licensing.
                 Some features are available only on the phone app.
@@ -3044,7 +3041,7 @@
           <article class="standard-card reveal">
             <span>Optional, for private investigators</span>
             <h3>Pro + Billing</h3>
-            <p>Branded invoices from inside each case, with every line and total worked out. Track retainers, payment stages and payments, and log hours, mileage (optional GPS) and expenses. Currently on Android. The app never processes payments.</p>
+            <p>Branded invoices from inside each case, with every line and total worked out. Track retainers, payment stages and payments, and log hours, mileage (optional GPS) and expenses. The app never processes payments.</p>
           </article>
         </div>
       </div>
@@ -3069,7 +3066,7 @@
             <div class="agency-point reveal">Scan the barcode on a U.S. or Canadian driver&rsquo;s license or ID; scan now and attach it to a claim later</div>
             <div class="agency-point reveal">VIN Search: read a VIN with the camera or speak it, and decode the vehicle</div>
             <div class="agency-point reveal">A readiness check shows what is still missing before you send</div>
-            <div class="agency-point reveal">An activity log for audits that cannot be edited or deleted, only exported</div>
+            <div class="agency-point reveal">An activity log of saved claims, ready to export as a PDF</div>
             <div class="agency-point reveal">Encrypted, password-protected backup, and Face ID or fingerprint lock</div>
             <div class="agency-point reveal">Full English and Spanish &mdash; reports follow the language you choose</div>
             <div class="agency-point reveal">ClaimNext Pro: monthly or yearly subscription. On Android, new subscribers get their first week at a reduced price.</div>
@@ -3121,9 +3118,9 @@
           </article>
 
           <article class="security-card surface reveal">
-            <span class="mini">Audit-ready</span>
-            <h3>A log you cannot quietly edit.</h3>
-            <p>Every action is recorded in the activity log. There is no delete &mdash; the log can only be exported.</p>
+            <span class="mini">Activity log</span>
+            <h3>A record of your saved claims.</h3>
+            <p>An activity log of saved claims, ready to export as a PDF.</p>
           </article>
 
           <article class="security-card surface reveal">
@@ -3287,7 +3284,7 @@
 
           <details class="reveal">
             <summary>How does BlueLineNote relate to CJIS?</summary>
-            <p>BlueLineNote does not connect to NCIC, III, or any CJIS system and receives no data from them. Draft content is entered by the officer; the optional VIN Search sends only a VIN to NHTSA&rsquo;s public decoder. The CJIS Security Policy applies to entities that access, process, store, or transmit Criminal Justice Information; BlueLineNote&rsquo;s servers receive no draft or report content. The device itself stays under your agency&rsquo;s existing mobile device management, encryption, and access-control policy. The FBI CJIS Security Policy, version 6.0 and later, is publicly available and may be shared without restriction &mdash; we are glad to work through it with your LASO or your state CJIS Systems Officer, who are the authorities on how it applies in your state.</p>
+            <p>BlueLineNote does not connect to NCIC, III, or any CJIS system and receives no data from them. The app never looks anyone up. Maps, address lookup, weather, VIN Search and phone dictation may use outside services. The CJIS Security Policy applies to entities that access, process, store, or transmit Criminal Justice Information; BlueLineNote&rsquo;s servers receive no draft or report content. The device itself stays under your agency&rsquo;s existing mobile device management, encryption, and access-control policy. The FBI CJIS Security Policy, version 6.0 and later, is publicly available and may be shared without restriction &mdash; we are glad to work through it with your LASO or your state CJIS Systems Officer, who are the authorities on how it applies in your state.</p>
           </details>
 
           <details class="reveal">
@@ -3297,7 +3294,7 @@
 
           <details class="reveal">
             <summary>Is BlueLineNote available for agency laptops (Windows or Mac)?</summary>
-            <p>Yes, for agencies, on request. A desktop deployment is scoped to your department&rsquo;s laptops and how officers share them, then quoted as a one-time platform fee plus yearly licensing. There is no individual or free desktop version. We quote only after confirming we can deliver, and nothing is billed for custom work until it is delivered. Some features are available only on the phone app and are not included in the laptop version.</p>
+            <p>Agency laptop versions are built to order. Contact us to confirm availability for your devices. A desktop deployment is scoped to your department&rsquo;s laptops and how officers share them, then quoted as a one-time platform fee plus yearly licensing. There is no individual or free desktop version. We quote only after confirming we can deliver, and nothing is billed for custom work until it is delivered. Some features are available only on the phone app and are not included in the laptop version.</p>
           </details>
 
           <details class="reveal">
@@ -3307,22 +3304,22 @@
 
           <details class="reveal">
             <summary>Can an agency test BlueLineNote with a small group?</summary>
-            <p>Yes. Agencies can discuss a limited evaluation, deployment approach, seat count, branding, and workflow configuration through the agency contact form.</p>
+            <p>Yes. Agencies can discuss a limited evaluation, deployment approach, seat count, and branding through the agency contact form.</p>
           </details>
 
           <details class="reveal">
             <summary>What is Investigator Suite, and is it included in our agency seats?</summary>
-            <p>Investigator Suite is a separate application from the same company, built for private investigators and investigators working cases rather than calls. It organizes a case into one folder &mdash; people, notes, photographs, timeline, interviews, surveillance logs, scanned identification &mdash; with a case dashboard, search, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, PDF and Word export, app lock, encrypted backup, and full English and Spanish. It is a separate purchase: an agency BlueLineNote seat does not include it, and it is not required to use BlueLineNote. Investigator Suite Pro is a monthly or yearly subscription with a 7-day free trial for new subscribers. Private investigators who bill clients can choose the optional Pro + Billing plan, currently on Android.</p>
+            <p>Investigator Suite is a separate application from the same company, built for private investigators and investigators working cases rather than calls. It organizes a case into one folder &mdash; people, notes, photographs, timeline, interviews, surveillance logs, scanned identification &mdash; with a case dashboard, search, a relationship map, on-device ID scanning, VIN Search, dictation, task reminders, PDF and Word export, app lock, encrypted backup, and full English and Spanish. It is a separate purchase: an agency BlueLineNote seat does not include it, and it is not required to use BlueLineNote. Investigator Suite Pro is a monthly or yearly subscription with a 7-day free trial for new subscribers. Private investigators who bill clients can choose the optional Pro + Billing plan.</p>
           </details>
 
           <details class="reveal">
             <summary>Does Investigator Suite handle data the same way BlueLineNote does?</summary>
-            <p>Yes, on the same rule. No account, no cloud, and no server-side copy of case content. The application looks nobody up &mdash; case content is entered by the investigator. The one outside request is VIN Search, which sends only the VIN to NHTSA&rsquo;s public decoder. The encrypted backup is a single password-protected file the investigator holds and stores wherever they choose.</p>
+            <p>Yes, on the same rule. No account, no cloud, and no server-side copy of case content. The application looks nobody up &mdash; case content is entered by the investigator. Address lookup, VIN Search and phone dictation may use outside services. The encrypted backup is a single password-protected file the investigator holds and stores wherever they choose.</p>
           </details>
 
           <details class="reveal">
             <summary>What is ClaimNext?</summary>
-            <p>ClaimNext is a standalone application from the same company, built for independent and staff insurance adjusters and available on iPhone and Android. It creates FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver&rsquo;s license barcode scanning, VIN Search, a readiness check for missing information, an activity log that cannot be edited or deleted, and PDF export, in English or Spanish. ClaimNext Pro is a monthly or yearly subscription. It is separate from BlueLineNote and not included in agency seats.</p>
+            <p>ClaimNext is a standalone application from the same company, built for independent and staff insurance adjusters and available on iPhone and Android. It creates FNOL claim reports with vehicles, parties, property damage and photographs, supplemental reports linked to the original claim, driver&rsquo;s license barcode scanning, VIN Search, a readiness check for missing information, an activity log of saved claims, and PDF export, in English or Spanish. ClaimNext Pro is a monthly or yearly subscription. It is separate from BlueLineNote and not included in agency seats.</p>
           </details>
 
           <details class="reveal">
@@ -3349,7 +3346,7 @@
           <p class="reveal">Questions about features, agency licensing and seat management, backup and restore, purchases and subscriptions, and reporting a problem with the application. The same address handles Investigator Suite, ClaimNext, and DutyNext.</p>
 
           <h3 class="reveal">What we cannot access</h3>
-          <p class="reveal">For privacy and user protection, BlueLineNote does not provide cloud storage or developer access to user-generated drafts, reports, scans, or records. We cannot retrieve, restore, or view your content &mdash; including if a device is lost or an unencrypted backup is unavailable.</p>
+          <p class="reveal">For privacy and user protection, BlueLineNote does not store your drafts, reports, scans, or records on its servers, and the developer has no access to them. We cannot retrieve, restore, or view your content &mdash; including if a device is lost or an unencrypted backup is unavailable.</p>
 
           <h3 class="reveal">Your responsibility</h3>
           <p class="reveal">Users are responsible for managing, exporting, backing up, and deleting their own data, and for following their department&rsquo;s policies for handling and retaining any information recorded using BlueLineNote.</p>
