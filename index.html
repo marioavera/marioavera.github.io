@@ -2039,6 +2039,39 @@
       align-items: start;
     }
 
+    .links-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+      align-items: center;
+      gap: 48px;
+      margin-top: 52px;
+    }
+
+    .links-panel h3 {
+      margin: 0 0 14px;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.15;
+    }
+
+    .links-panel p {
+      margin: 0;
+    }
+
+    .links-panel video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (max-width: 900px) {
+      .links-panel {
+        grid-template-columns: 1fr;
+        gap: 26px;
+      }
+    }
+
     .app-gallery {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -2431,6 +2464,14 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="links-panel reveal" id="links">
+          <div>
+            <h3>Links: your own case analytics</h3>
+            <p class="section-copy">See the people, phones, addresses and vehicles your cases have in common, on a map.</p>
+          </div>
+          <video src="bluelinenote-links.mp4" width="640" height="640" autoplay loop muted playsinline aria-label="BlueLineNote Links map connecting cases that share people, phones and addresses"></video>
         </div>
 
         <div class="app-gallery reveal" aria-label="BlueLineNote application screens">
